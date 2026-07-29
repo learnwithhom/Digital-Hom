@@ -1,0 +1,1 @@
+import type { MetadataRoute } from "next"; import { site } from "@/lib/utils"; export default function sitemap():MetadataRoute.Sitemap{return ['','/about','/services','/south-korea-study','/blog','/contact','/book'].map(path=>({url:`${site.url}${path}`,lastModified:new Date(),changeFrequency:'weekly',priority:path===''?1:.7}))}

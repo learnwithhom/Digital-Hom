@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base { * { @apply border-white/10; } html { scroll-behavior:smooth; } body { @apply bg-ink text-white antialiased; background-image: radial-gradient(circle at 15% 5%,rgba(0,229,255,.12),transparent 24rem),radial-gradient(circle at 85% 20%,rgba(139,92,246,.14),transparent 28rem); } ::selection { @apply bg-cyan/30 text-white; } }
+@layer components { .shell { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; } .glass { @apply border border-white/10 bg-white/[.045] backdrop-blur-xl; } .eyebrow { @apply text-xs font-semibold uppercase tracking-[.2em] text-cyan; } .headline { @apply font-semibold tracking-[-.055em]; } .muted { @apply text-slate-400; } }

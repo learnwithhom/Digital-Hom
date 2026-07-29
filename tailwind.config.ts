@@ -1,0 +1,2 @@
+import type { Config } from "tailwindcss";
+export default { content: ["./app/**/*.{ts,tsx}","./components/**/*.{ts,tsx}"], theme: { extend: { colors: { ink:"#050816", cyan:"#00E5FF", violet:"#8B5CF6" }, boxShadow: { glow:"0 0 36px rgba(0,229,255,.18)" }, backgroundImage: { grid:"linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px)" } } }, plugins: [] } satisfies Config;
